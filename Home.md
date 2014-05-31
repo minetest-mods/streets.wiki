@@ -4,9 +4,18 @@
 ## Changelog
 ### 1.4.3 -> ?
 #### Big changes
-*
+* Add some awards
+* New trafficlight nodebox
+* Better trafficlight coding
+* On minetest_next, use fancy formspec design
+* Add a big pole for trafficlights
 
 #### Smaller changes
+* Infotext for signs (@crazyR14)
+* Bugfix with construction fence (@CraigyDavi)
+* Move textures into one directory (streets/streetsmod/textures)
+* Add german trabslation (@webdesigner97, @Xanthin)
+* Add hotfix submod
 
 ### 1.3.3 -> 1.4
 #### Big changes
