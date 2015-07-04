@@ -23,7 +23,7 @@ Each of them represents a trafficlight state and might also contain a "trafficli
 To make it show some lights, you just have to send one of the five commands to it:
 
 ```lua
-digilines_send("channel", "RED")
+digiline_send("channel", "RED")
 ```
 Of course you have to replace _channel_ with the channel you gave the trafficlight when you set it up. Don't forget to replace _RED_ with the command you actually want to see!
 
