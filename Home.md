@@ -11,6 +11,9 @@
 
 #### Other
 
+
+***
+
 ### 1.4.3 -> 1.5
 #### Big changes
 * Add some awards
@@ -25,6 +28,9 @@
 * Move textures into one directory (streets/streetsmod/textures)
 * Add german trabslation (@webdesigner97, @Xanthin)
 * Add hotfix submod
+
+
+***
 
 ### 1.3.3 -> 1.4
 #### Big changes
