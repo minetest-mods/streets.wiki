@@ -1,6 +1,7 @@
 # Changelog
 ## 2.0 "Lorem Ipsum"
 _not yet available_
+
 _Please note: This version is still in development and this list could be changed_
 ### New features
 * introducing new road markings
