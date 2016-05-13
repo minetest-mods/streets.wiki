@@ -1,5 +1,4 @@
 # Welcome to the StreetsMod-Wiki!
-![StreetsMod-Logo](http://i.imgur.com/mVe0A7C.jpg)
 
 ## Changelog
 ### 2.0 "Lorem Ipsum"
