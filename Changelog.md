@@ -2,13 +2,18 @@
 ## 2.0 "Lorem Ipsum"
 _not yet available_
 ### New features
+* introducing new road markings
+* introducing the storm drain
+* introducing colored asphalt
 
 ### Bugfixes and improvements
+* Complete redesign of delineators
 
 ### API
+* introducing the StreetsMod API
 
 ### Other
-
+* textures are 16x16px now
 
 ***
 
