@@ -1,7 +1,8 @@
 # Welcome to the StreetsMod-Wiki!
-_not yet available_
+
 ## Changelog
 ### 2.0 "Lorem Ipsum"
+_not yet available_
 #### New features
 
 #### Bugfixes and improvements
