@@ -14,6 +14,7 @@
 ***
 
 ### 1.4.3 -> 1.5
+_released on 31 May 2014_
 #### Big changes
 * Add some awards
 * New trafficlight nodebox
@@ -32,6 +33,7 @@
 ***
 
 ### 1.3.3 -> 1.4
+_released on 24 November 2013_
 #### Big changes
 * Trafficlight
 * Streetlamp
