@@ -2,6 +2,15 @@
 ![StreetsMod-Logo](http://i.imgur.com/mVe0A7C.jpg)
 
 ## Changelog
+### 2.0 "Lorem Ipsum"
+#### New features
+
+#### Bugfixes and improvements
+
+#### API
+
+#### Other
+
 ### 1.4.3 -> 1.5
 #### Big changes
 * Add some awards
