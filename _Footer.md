@@ -1,1 +1,1 @@
-**[Forum](https://forum.minetest.net/viewtopic.php?f=11&t=2984) | [Github](http://github.com/webdesigner97/streets)**
+**[Forum](https://forum.minetest.net/viewtopic.php?f=11&t=2984) | [Github](http://github.com/webdesigner97/streets) | [Devblog](https://github.com/webdesigner97/streets/wiki/Devblog)**
