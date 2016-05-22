@@ -1,4 +1,3 @@
-# Changelog
 ## 2.0 "Lorem Ipsum"
 _not yet available_
 
