@@ -15,9 +15,13 @@ This untextured prototype prints the markings on asphalt surfaces without having
 
 Let's say we want to transform a stack of red asphalt into a stack of red asphalt with a yellow double solid center line:
 1. Make sure the dye tank of the desired color is filled, otherwise fill it (slot not visible in screenshot)
+
 2. Switch to mode "yellow" by clicking the button with the "Yellow dye" on it
+
 3. Move the template from the list into the template slot (right)
+
 4. Move your stack of asphalt into the input slot (left)
+
 5. Wait for it to finish its work (1-2s per node)
 
 The screenshot of the workshop's form is not showing the final form, it still lacks some content: ink refill slots (under the color buttons) and at least labels for the input and template slots.
