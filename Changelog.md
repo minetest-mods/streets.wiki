@@ -3,12 +3,16 @@ _not yet available_
 
 _Please note: This version is still in development and this list could be changed_
 ### New features
-* introducing new road markings
+* all markings available in white and yellow
+* all markings available as printed-on-node and flat (without surface texture)
 * introducing the storm drain
-* introducing colored asphalt
+* introducing colored asphalt (red, blue, yellow)
+* Asphalt workshop for printing markings onto asphalt
 
 ### Bugfixes and improvements
 * Complete redesign of delineators
+* Simple manhole replaced by advanced manhole
+* Markings also shown on front (and back for slabs) of asphalt
 
 ### API
 * introducing the StreetsMod API
