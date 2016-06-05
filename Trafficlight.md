@@ -1,3 +1,5 @@
+**IMPORTANT: This wiki page is for the old trafficlight system.**
+
 Trafficlights can be controlled with the digilines (some kind of data wire) of Jeija's mod [digilines](https://forum.minetest.net/viewtopic.php?id=5263).
 
 ## Setup
