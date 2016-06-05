@@ -6,7 +6,7 @@ _Please note: This version is still in development and this list could be change
 * all markings available in white and yellow
 * all markings available as printed-on-node and flat (without surface texture)
 * introducing the storm drain
-* introducing colored asphalt (red, blue, yellow)
+* introducing colored asphalt (red, blue)
 * Asphalt workshop for printing markings onto asphalt
 
 ### Bugfixes and improvements
