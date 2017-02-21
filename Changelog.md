@@ -1,24 +1,34 @@
-## 2.0 "Lorem Ipsum"
+## 2.0
 _not yet available_
 
 _Please note: This version is still in development and this list could be changed_
 ### New features
-* all markings available in white and yellow
-* all markings available as printed-on-node and flat (without surface texture)
-* introducing the storm drain
-* introducing colored asphalt (red, blue)
-* Asphalt workshop for printing markings onto asphalt
+* All markings available in white and yellow
+* All markings available as printed-on-node and flat (without surface texture)
+* Introducing the storm drain
+* Introducing colored asphalt (red, blue)
+* Asphalt workshop for printing markings
+* Sign workshop for making signs
+* Three different sign types: Minetest style, American style, EU style
+* Adding chain link fence
+* New guardrails
+* New bollards
+* New matrix screens
+* New roadwork-related things
+
 
 ### Bugfixes and improvements
 * Complete redesign of delineators
 * Simple manhole replaced by advanced manhole
 * Markings also shown on front (and back for slabs) of asphalt
+* Better traffic light system
+* Better streetlight system 
 
 ### API
-* introducing the StreetsMod API
+* Introducing the StreetsMod API
 
 ### Other
-* textures are 16x16px now
+* Textures are mostly 16x16px now
 
 ***
 
