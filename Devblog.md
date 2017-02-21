@@ -1,3 +1,8 @@
+## Release of Streets 2.0
+_Tuesday, 21 Feb 2017_
+
+Streets 2.0 is finally ready to be released!
+
 ## Getting rid of craft recipes
 _Sunday, 22 May 2016_
 
