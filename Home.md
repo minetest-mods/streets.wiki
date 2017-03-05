@@ -1,4 +1,5 @@
 # Streets Mod
+![](https://raw.githubusercontent.com/minetest-streets/streets/master/forum_title.png)
 You can navigate through the wiki by using the sidebar on the right-hand side.
 
 You will find information about using the streets mod and about development of the streets mod.
