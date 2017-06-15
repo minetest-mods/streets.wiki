@@ -1,7 +1,6 @@
 ## 2.0
-_not yet available_
 
-_Please note: This version is still in development and this list could be changed_
+_Please note: This list may not be complete._
 ### New features
 * All markings available in white and yellow
 * All markings available as printed-on-node and flat (without surface texture)
